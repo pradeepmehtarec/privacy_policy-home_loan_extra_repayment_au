@@ -1,2 +1,0 @@
-# privacy_policy-home_loan_extra_repayment_au
-Privacy policy for home_loan_extra_repayment_au
